@@ -351,8 +351,32 @@ img {
 }
 
 .details-section .detail-card {
+  position: relative;
+  overflow: hidden;
   border: 1px solid rgba(234, 214, 157, 0.9);
   border-radius: 14px;
+}
+
+.details-section .detail-card::after {
+  content: "✦";
+  position: absolute;
+  z-index: 3;
+  top: 12px;
+  right: 16px;
+  color: #ffe7a0;
+  font-size: 28px;
+  line-height: 1;
+  pointer-events: none;
+  text-shadow: 0 0 8px rgba(255, 231, 160, 0.95), 0 0 20px rgba(255, 231, 160, 0.7);
+  animation: detailsSparkle 1.8s ease-in-out infinite;
+}
+
+.details-section .row > div:nth-child(2) .detail-card::after {
+  animation-delay: 0.6s;
+}
+
+.details-section .row > div:nth-child(3) .detail-card::after {
+  animation-delay: 1.2s;
 }
 
 .details-section .row > div {
@@ -396,11 +420,14 @@ img {
   text-align: center;
   background: white;
   border: 1px solid #e8dfd2;
-  transition: transform 0.3s;
+  border-radius: 22px;
+  box-shadow: 0 14px 32px rgba(7, 29, 74, 0.16);
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .event-card:hover {
   transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(7, 29, 74, 0.24);
 }
 
 .featured-event {
@@ -412,6 +439,17 @@ img {
   color: var(--gold-dark);
   font-size: 36px;
   margin-bottom: 15px;
+}
+
+.events-section .event-icon {
+  width: 66px;
+  height: 66px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 16px;
+  border: 1px solid rgba(213, 181, 109, 0.6);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #fffdf8, #f4ecd9);
 }
 
 .event-card h3 {
@@ -1416,6 +1454,42 @@ body.envelope-active {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23ead69d' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='m4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
+@media (max-width: 991px) {
+  .wedding-navbar .container {
+    position: relative;
+  }
+
+  .wedding-navbar .navbar-collapse {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 12px;
+    width: min(280px, calc(100vw - 32px));
+    padding: 8px 14px;
+    border: 1px solid rgba(234, 214, 157, 0.55);
+    border-radius: 12px;
+    background: rgba(7, 29, 74, 0.97);
+    box-shadow: 0 12px 30px rgba(7, 29, 74, 0.24);
+    backdrop-filter: blur(12px);
+  }
+
+  .wedding-navbar .navbar-nav {
+    padding: 4px 0;
+    align-items: stretch !important;
+  }
+
+  .wedding-navbar .navbar-nav .nav-link {
+    margin: 0;
+    padding: 11px 8px;
+    border-bottom: 1px solid rgba(234, 214, 157, 0.18);
+    color: #fffaf2;
+    font-size: 14px;
+  }
+
+  .wedding-navbar .navbar-nav .nav-item:last-child .nav-link {
+    border-bottom: 0;
+  }
+}
+
 .hero-section {
   background:
     linear-gradient(135deg, rgba(5, 20, 55, 0.82), rgba(15, 48, 104, 0.58)),
@@ -1528,6 +1602,36 @@ body.envelope-active {
   color: white;
 }
 
+.events-section {
+  background:
+    linear-gradient(135deg, rgba(7, 29, 74, 0.84), rgba(75, 22, 34, 0.72)),
+    url("../assets/images/indian-wedding-stage.jpg") center 72% / cover no-repeat;
+}
+
+.events-section > .container > .text-center {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 18px 24px 12px;
+  border: 1px solid rgba(234, 214, 157, 0.58);
+  border-radius: 20px;
+  background: rgba(7, 29, 74, 0.58);
+  box-shadow: 0 12px 32px rgba(7, 29, 74, 0.2);
+  backdrop-filter: blur(6px);
+}
+
+.events-section .section-label {
+  color: #ead69d;
+}
+
+.events-section .section-title {
+  color: #fffaf2;
+  text-shadow: 0 3px 16px rgba(7, 29, 74, 0.72);
+}
+
+.events-section .muted-text {
+  color: rgba(255, 255, 255, 0.96);
+}
+
 .countdown-section {
   background:
     linear-gradient(rgba(7, 29, 74, 0.68), rgba(7, 29, 74, 0.78)),
@@ -1552,12 +1656,13 @@ body.envelope-active {
 }
 
 .countdown-section .countdown-wrapper {
-  width: 322px;
+  width: 344px;
   max-width: 100%;
   margin: 32px auto 0;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 160px));
-  gap: 2px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 6px;
+  row-gap: 12px;
   animation: countBoxFloat 5s ease-in-out infinite;
 }
 
@@ -1624,12 +1729,38 @@ body.envelope-active {
   position: relative;
   isolation: isolate;
   background:
-    linear-gradient(rgba(255, 253, 248, 0.25), rgba(255, 253, 248, 0.25)),
-    url("../assets/images/background-celebration.jpeg?v=20261128") center 55% / cover no-repeat;
+    radial-gradient(circle at 12% 20%, rgba(234, 214, 157, 0.5), transparent 28%),
+    radial-gradient(circle at 88% 78%, rgba(199, 123, 142, 0.22), transparent 32%),
+    linear-gradient(135deg, #fffaf3 0%, #f8e9e7 52%, #f3e8ec 100%);
+}
+
+.details-section::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.48;
+  background-image:
+    radial-gradient(circle, rgba(174, 133, 59, 0.7) 1px, transparent 1.8px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.95) 1.5px, transparent 2.5px);
+  background-position: 0 0, 60px 75px;
+  background-size: 110px 105px, 170px 160px;
+  animation: detailsSparkleField 7s ease-in-out infinite alternate;
+}
+
+.details-section > .container {
+  position: relative;
+  z-index: 1;
 }
 
 .details-section .section-title {
+  color: #652b3a;
   text-shadow: 0 2px 14px rgba(255, 253, 248, 0.95);
+}
+
+.details-section .section-label {
+  color: #8b5a36;
 }
 
 .detail-card,
@@ -2013,6 +2144,22 @@ body.envelope-active {
   50% { translate: 0 -7px; }
 }
 
+@keyframes detailsSparkle {
+  0%, 100% { opacity: 0.35; transform: scale(0.75) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.2) rotate(18deg); }
+}
+
+@keyframes detailsSparkleField {
+  from {
+    opacity: 0.2;
+    background-position: 0 0, 60px 75px;
+  }
+  to {
+    opacity: 0.58;
+    background-position: 28px 20px, 35px 48px;
+  }
+}
+
 @keyframes mapFramePulse {
   0%, 100% { border-color: rgba(213, 181, 109, 0.36); }
   50% { border-color: rgba(213, 181, 109, 0.85); }
@@ -2270,6 +2417,11 @@ body {
     padding: 8px 13px;
   }
 
+  .slide-track > #events {
+    align-items: flex-start;
+    padding: 104px 15px 100px;
+  }
+
   .slide-track > .section-padding {
     padding: 76px 15px 42px;
   }
@@ -2407,7 +2559,8 @@ body {
   .countdown-section .countdown-wrapper {
     width: 302px;
     margin-top: 22px;
-    grid-template-columns: repeat(2, minmax(0, 150px));
+    column-gap: 4px;
+    row-gap: 10px;
   }
 
   .countdown-section .count-box {

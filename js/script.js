@@ -147,14 +147,14 @@ navLinks.forEach(function (link) {
 
 const revealElements = document.querySelectorAll(
   ".section-padding > .container, .countdown-section > .container, .footer-section > .container, " +
-  ".detail-card, .event-card, .story-image, .gallery-grid img"
+  ".detail-card, .event-card, .story-image"
 );
 
 const slideViewport = document.getElementById("slideViewport");
 const slideTrack = document.getElementById("slideTrack");
 const slideHintText = document.getElementById("slideHintText");
 const slides = Array.from(slideTrack.children);
-const slideTransitionEffects = ["push", "dissolve", "wipe", "push", "cover", "fade", "dissolve", "wipe", "cover"];
+const slideTransitionEffects = ["push", "dissolve", "wipe", "push", "cover", "fade", "dissolve", "wipe"];
 let activeSlideIndex = 0;
 let slideGestureStart = null;
 let slideGestureLocked = false;
