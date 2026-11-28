@@ -147,7 +147,7 @@ navLinks.forEach(function (link) {
 
 const revealElements = document.querySelectorAll(
   ".section-padding > .container, .countdown-section > .container, .footer-section > .container, " +
-  ".detail-card, .event-card, .story-image"
+  ".detail-card, .story-image"
 );
 
 const slideViewport = document.getElementById("slideViewport");
