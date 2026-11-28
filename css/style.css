@@ -1732,9 +1732,8 @@ body.envelope-active {
   position: relative;
   isolation: isolate;
   background:
-    radial-gradient(circle at 12% 20%, rgba(234, 214, 157, 0.5), transparent 28%),
-    radial-gradient(circle at 88% 78%, rgba(199, 123, 142, 0.22), transparent 32%),
-    linear-gradient(135deg, #fffaf3 0%, #f8e9e7 52%, #f3e8ec 100%);
+    linear-gradient(135deg, rgba(7, 29, 74, 0.76), rgba(75, 22, 34, 0.66)),
+    url("../assets/images/indian-wedding-stage.jpg") center 72% / cover no-repeat;
 }
 
 .details-section::after {
@@ -1758,12 +1757,12 @@ body.envelope-active {
 }
 
 .details-section .section-title {
-  color: #652b3a;
-  text-shadow: 0 2px 14px rgba(255, 253, 248, 0.95);
+  color: #fffaf2;
+  text-shadow: 0 3px 18px rgba(7, 29, 74, 0.55);
 }
 
 .details-section .section-label {
-  color: #8b5a36;
+  color: #ead69d;
 }
 
 .detail-card,
@@ -1774,7 +1773,7 @@ body.envelope-active {
 }
 
 .engagement-detail-card {
-  min-height: 220px;
+  min-height: 280px;
   background:
     linear-gradient(rgba(7, 29, 74, 0.62), rgba(7, 29, 74, 0.72)),
     url("../assets/images/engagement-ring.JPG") center 55% / cover no-repeat;
@@ -1824,7 +1823,7 @@ body.envelope-active {
 }
 
 .reception-detail-card {
-  min-height: 220px;
+  min-height: 280px;
   background:
     linear-gradient(rgba(7, 29, 74, 0.62), rgba(7, 29, 74, 0.72)),
     url("../assets/images/Reception.JPG?v=20261128") center 55% / cover no-repeat;
@@ -1870,7 +1869,7 @@ body.envelope-active {
 }
 
 .marriage-detail-card {
-  min-height: 220px;
+  min-height: 280px;
   background:
     linear-gradient(rgba(7, 29, 74, 0.62), rgba(7, 29, 74, 0.72)),
     url("../assets/images/magalsutra.jpeg?v=20261128") center 55% / cover no-repeat;
@@ -1913,6 +1912,21 @@ body.envelope-active {
   margin: 0;
   font-size: 18px;
   line-height: 1.8;
+}
+
+.details-section .engagement-detail-content .detail-meta,
+.details-section .marriage-detail-content .detail-meta,
+.details-section .reception-detail-content .detail-meta {
+  margin: 5px 0 0;
+  font-size: 13px;
+  line-height: 1.35;
+  letter-spacing: 0.2px;
+}
+
+.details-section .detail-meta i {
+  margin-right: 5px;
+  color: #ead69d;
+  font-size: 12px;
 }
 
 .event-card {
@@ -2409,6 +2423,7 @@ body {
     padding: 8px 13px;
   }
 
+  .slide-track > #details,
   .slide-track > #events {
     align-items: flex-start;
     padding: 104px 15px 100px;
