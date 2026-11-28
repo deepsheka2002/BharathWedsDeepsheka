@@ -573,11 +573,6 @@ img {
   color: white;
 }
 
-.footer-heart {
-  color: #e5c28f;
-  font-size: 25px;
-}
-
 .footer-section h2 {
   font-family: var(--heading);
   font-size: 42px;
@@ -1439,6 +1434,10 @@ body.envelope-active {
   color: #ead69d;
 }
 
+.navbar-brand[hidden] {
+  display: none !important;
+}
+
 .navbar-brand span,
 .nav-link:hover {
   color: var(--gold);
@@ -1457,6 +1456,10 @@ body.envelope-active {
 @media (max-width: 991px) {
   .wedding-navbar .container {
     position: relative;
+  }
+
+  .wedding-navbar .navbar-toggler {
+    margin-left: auto;
   }
 
   .wedding-navbar .navbar-collapse {
@@ -1955,7 +1958,6 @@ body.envelope-active {
   border-top: 1px solid rgba(213, 181, 109, 0.55);
 }
 
-.footer-heart,
 .footer-section h2 span,
 .footer-line,
 .footer-thanks {
@@ -2081,10 +2083,6 @@ body.envelope-active {
   animation: mapFramePulse 5s ease-in-out infinite;
 }
 
-.footer-heart {
-  animation: heartBeat 2.4s ease-in-out infinite;
-}
-
 .reveal {
   transition: opacity 0.85s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -2163,12 +2161,6 @@ body.envelope-active {
 @keyframes mapFramePulse {
   0%, 100% { border-color: rgba(213, 181, 109, 0.36); }
   50% { border-color: rgba(213, 181, 109, 0.85); }
-}
-
-@keyframes heartBeat {
-  0%, 100% { transform: scale(1); }
-  8%, 20% { transform: scale(1.14); }
-  14%, 28% { transform: scale(1); }
 }
 
 @media (prefers-reduced-motion: reduce) {

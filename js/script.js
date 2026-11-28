@@ -153,6 +153,7 @@ const revealElements = document.querySelectorAll(
 const slideViewport = document.getElementById("slideViewport");
 const slideTrack = document.getElementById("slideTrack");
 const slideHintText = document.getElementById("slideHintText");
+const navbarBrand = document.querySelector(".navbar-brand");
 const slides = Array.from(slideTrack.children);
 const slideTransitionEffects = ["push", "dissolve", "wipe", "push", "cover", "fade", "dissolve", "wipe"];
 let activeSlideIndex = 0;
@@ -180,6 +181,8 @@ function goToSlide(index) {
 
   activeSlideIndex = nextIndex;
   slideTrack.style.transform = `translate3d(-${activeSlideIndex * 100}vw, 0, 0)`;
+  navbarBrand.hidden = !slides[nextIndex].classList.contains("countdown-section") &&
+    !slides[nextIndex].classList.contains("footer-section");
   slideHintText.textContent = activeSlideIndex === slides.length - 1
     ? "Swipe to go back"
     : "Tap or swipe to continue";
