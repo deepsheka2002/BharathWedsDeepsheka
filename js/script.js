@@ -209,7 +209,31 @@ function goToSlideFromHash(hash) {
   return false;
 }
 
-if (!goToSlideFromHash(window.location.hash)) {
+function goToSlideTargetFromHash(hash, smoothScroll) {
+  const targetElement = document.getElementById(hash.replace(/^#/, ""));
+  if (!targetElement) return false;
+
+  const targetSlide = targetElement.closest(".slide-scrollable");
+  const targetSlideIndex = slides.indexOf(targetSlide);
+  if (!targetSlide || targetSlideIndex === -1) return false;
+
+  goToSlide(targetSlideIndex);
+
+  const targetTop =
+    targetElement.getBoundingClientRect().top -
+    targetSlide.getBoundingClientRect().top +
+    targetSlide.scrollTop;
+  targetSlide.scrollTo({
+    top: targetTop,
+    behavior: smoothScroll ? "smooth" : "auto"
+  });
+  return true;
+}
+
+if (
+  !goToSlideFromHash(window.location.hash) &&
+  !goToSlideTargetFromHash(window.location.hash, false)
+) {
   goToSlide(0);
 }
 
@@ -217,6 +241,12 @@ document.querySelectorAll('a[href^="#"]').forEach(function (link) {
   link.addEventListener("click", function (event) {
     const targetHash = link.getAttribute("href");
     if (targetHash && goToSlideFromHash(targetHash)) {
+      event.preventDefault();
+      window.history.replaceState(null, "", targetHash);
+      return;
+    }
+
+    if (targetHash && goToSlideTargetFromHash(targetHash, true)) {
       event.preventDefault();
       window.history.replaceState(null, "", targetHash);
     }

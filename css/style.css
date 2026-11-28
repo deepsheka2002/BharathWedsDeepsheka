@@ -337,6 +337,17 @@ img {
   background: var(--ivory);
 }
 
+.details-section a.detail-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.details-section a.detail-card:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
 .detail-card {
   height: 100%;
   padding: 40px 20px;
@@ -2546,25 +2557,26 @@ body {
   }
 
   .slide-track > #details .row > div {
-    flex: 0 0 50%;
-    width: 50%;
+    flex: 0 0 100%;
+    width: 100%;
   }
 
   .slide-track > #details .detail-card {
-    padding: 16px 8px;
+    min-height: 230px;
+    padding: 16px 12px;
   }
 
   .slide-track > #details .detail-card i {
-    font-size: 25px;
+    font-size: 28px;
   }
 
   .slide-track > #details .detail-card h3 {
-    margin: 10px 0 6px;
-    font-size: 20px;
+    margin: 12px 0 8px;
+    font-size: 26px;
   }
 
   .slide-track > #details .detail-card p {
-    font-size: 11px;
+    font-size: 14px;
   }
 
   .slide-track > #details .engagement-detail-card h3,

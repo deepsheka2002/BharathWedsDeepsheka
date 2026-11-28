@@ -226,7 +226,9 @@
 
       <div class="row g-4 mt-4 justify-content-center">
         <div class="col-md-6 col-lg-4">
-          <div class="detail-card engagement-detail-card">
+          <a class="detail-card engagement-detail-card"
+             href="#location-madurai"
+             aria-label="Show the engagement and marriage location in Madurai">
             <div class="engagement-detail-content">
               <i class="bi bi-calendar-heart" aria-hidden="true"></i>
               <h3>Engagement</h3>
@@ -234,11 +236,13 @@
               <p class="detail-meta"><i class="bi bi-clock" aria-hidden="true"></i> Time to be announced</p>
               <p class="detail-meta"><i class="bi bi-geo-alt" aria-hidden="true"></i> Madurai, Tamil Nadu</p>
             </div>
-          </div>
+          </a>
         </div>
 
         <div class="col-md-6 col-lg-4">
-          <div class="detail-card marriage-detail-card">
+          <a class="detail-card marriage-detail-card"
+             href="#location-madurai"
+             aria-label="Show the engagement and marriage location in Madurai">
             <div class="marriage-detail-content">
               <i class="bi bi-heart" aria-hidden="true"></i>
               <h3>Marriage</h3>
@@ -246,11 +250,13 @@
               <p class="detail-meta"><i class="bi bi-clock" aria-hidden="true"></i> Time to be announced</p>
               <p class="detail-meta"><i class="bi bi-geo-alt" aria-hidden="true"></i> Madurai, Tamil Nadu</p>
             </div>
-          </div>
+          </a>
         </div>
 
         <div class="col-md-6 col-lg-4">
-          <div class="detail-card reception-detail-card">
+          <a class="detail-card reception-detail-card"
+             href="#location-chennai"
+             aria-label="Show the reception location in Chennai">
             <div class="reception-detail-content">
               <i class="bi bi-calendar2-heart" aria-hidden="true"></i>
               <h3>Reception</h3>
@@ -258,7 +264,7 @@
               <p class="detail-meta"><i class="bi bi-clock" aria-hidden="true"></i> Time to be announced</p>
               <p class="detail-meta"><i class="bi bi-geo-alt" aria-hidden="true"></i> Chennai, Tamil Nadu</p>
             </div>
-          </div>
+          </a>
         </div>
       </div>
     </div>
@@ -268,24 +274,45 @@
   <section class="section-padding location-section slide-scrollable" id="location">
     <div class="container text-center">
       <p class="section-label">FIND YOUR WAY</p>
-      <h2 class="section-title">The Wedding Venue</h2>
-      <h3 class="venue-name">Madurai</h3>
-      <p class="muted-text">Tamil Nadu, India</p>
+      <h2 class="section-title">Celebration Locations</h2>
 
-      <div class="map-container mt-4">
-        <iframe
-          title="Wedding venue map in Madurai"
-          src="https://maps.google.com/maps?q=Madurai%2C%20Tamil%20Nadu%2C%20India&t=&z=13&ie=UTF8&iwloc=&output=embed"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
+      <div class="row g-4 mt-2">
+        <div class="col-md-6 location-venue" id="location-madurai">
+          <h3 class="venue-name">Engagement &amp; Marriage</h3>
+          <p class="muted-text">Madurai, Tamil Nadu</p>
+          <div class="map-container mt-3">
+            <iframe
+              title="Map to the engagement and marriage venue in Madurai"
+              src="https://maps.google.com/maps?q=Madurai%2C%20Tamil%20Nadu%2C%20India&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Madurai+Tamil+Nadu+India"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-gold mt-3">
+            <i class="bi bi-geo-alt"></i> Directions to Madurai
+          </a>
+        </div>
+
+        <div class="col-md-6 location-venue" id="location-chennai">
+          <h3 class="venue-name">Reception</h3>
+          <p class="muted-text">Chennai, Tamil Nadu</p>
+          <div class="map-container mt-3">
+            <iframe
+              title="Map to the reception venue in Chennai"
+              src="https://maps.google.com/maps?q=Chennai%2C%20Tamil%20Nadu%2C%20India&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Chennai+Tamil+Nadu+India"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-gold mt-3">
+            <i class="bi bi-geo-alt"></i> Directions to Chennai
+          </a>
+        </div>
       </div>
-
-      <a href="https://www.google.com/maps/search/?api=1&query=Madurai+Tamil+Nadu+India"
-         target="_blank" rel="noopener noreferrer"
-         class="btn btn-gold mt-4">
-        <i class="bi bi-geo-alt"></i> Get Directions
-      </a>
     </div>
   </section>
 
