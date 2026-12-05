@@ -1629,6 +1629,286 @@ body.envelope-active {
   border-bottom: 1px solid rgba(213, 181, 109, 0.35);
 }
 
+.invitation-event-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 820px;
+  margin: 28px auto 22px;
+}
+
+.invitation-event-card {
+  position: relative;
+  min-height: 390px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 30px 24px 24px;
+  border: 1px solid rgba(213, 181, 109, 0.85);
+  border-radius: 14px;
+  background:
+    radial-gradient(circle at 50% 0, rgba(213, 181, 109, 0.12), transparent 34%),
+    rgba(255, 253, 248, 0.97);
+  box-shadow: 0 14px 36px rgba(73, 57, 46, 0.11);
+}
+
+.invitation-card-ornament {
+  color: var(--gold-dark);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.invitation-card-label {
+  margin: 12px 0 10px !important;
+  color: var(--gold-dark);
+  font-size: 10px !important;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.invitation-event-card h3 {
+  margin: 4px 0 14px;
+  color: var(--royal-blue);
+  font-family: var(--heading);
+  font-size: 28px;
+  line-height: 1.15;
+}
+
+.invitation-couple-names {
+  margin: 0 0 16px;
+  color: var(--royal-blue);
+  font-family: var(--script);
+  font-size: 38px;
+  line-height: 1;
+}
+
+.invitation-couple-names span {
+  color: var(--gold-dark);
+  font-family: var(--heading);
+  font-size: 22px;
+}
+
+.invitation-event-card p {
+  margin: 2px 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.invitation-event-card .invitation-event-location {
+  color: var(--royal-blue);
+  font-weight: 700;
+}
+
+.invitation-event-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.invitation-event-actions a {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  background: #fffdf8;
+  color: var(--royal-blue);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.invitation-event-actions a i {
+  color: var(--gold-dark);
+  font-size: 16px;
+}
+
+.invitation-event-actions a:hover,
+.invitation-event-actions a:focus-visible {
+  transform: translateY(-2px);
+  background: #f2e5bd;
+}
+
+.invitation-page-card {
+  max-width: 760px;
+  min-height: 610px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 52px 36px 42px;
+}
+
+.slide-track > #invitation .invitation-page-card {
+  width: 344px;
+  max-width: calc(100vw - 30px);
+  min-height: 610px;
+  background:
+    linear-gradient(rgba(255, 253, 248, 0.18), rgba(255, 253, 248, 0.28)),
+    url("../assets/images/engagementmarraige-optimized.jpg") center 50% / cover no-repeat;
+  background-color: transparent;
+  border: 0;
+  border-radius: 18px;
+  box-shadow: none;
+}
+
+.slide-track > #invitation .invitation-page-card::before,
+.slide-track > #invitation .invitation-page-card::after {
+  display: none;
+}
+
+.slide-track > #invitation .invitation-card-eyebrow,
+.slide-track > #reception-invitation .invitation-card-eyebrow,
+.slide-track > #invitation .invitation-card-title,
+.slide-track > #reception-invitation .invitation-card-title,
+.slide-track > #invitation .invitation-welcome,
+.slide-track > #reception-invitation .invitation-welcome,
+.slide-track > #invitation .invitation-couple-names,
+.slide-track > #reception-invitation .invitation-couple-names,
+.slide-track > #invitation .invitation-page-details,
+.slide-track > #reception-invitation .invitation-page-details,
+.slide-track > #invitation .invitation-event-location,
+.slide-track > #reception-invitation .invitation-event-location {
+  position: relative;
+  z-index: 2;
+}
+
+.slide-track > #invitation .invitation-card-title,
+.slide-track > #reception-invitation .invitation-card-title {
+  margin: 10px 0 12px;
+  text-shadow: 0 2px 12px rgba(255, 255, 255, 0.9);
+}
+
+.slide-track > #invitation .invitation-welcome,
+.slide-track > #reception-invitation .invitation-welcome {
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: rgba(255, 253, 248, 0.72);
+  color: #5e4a3d;
+  text-shadow: 0 1px 8px rgba(255, 255, 255, 0.95);
+}
+
+.slide-track > #invitation .invitation-couple-names,
+.slide-track > #reception-invitation .invitation-couple-names {
+  text-shadow: 0 2px 12px rgba(255, 255, 255, 0.95);
+}
+
+.slide-track > #invitation .invitation-page-details,
+.slide-track > #reception-invitation .invitation-page-details {
+  border-top-color: rgba(185, 154, 85, 0.75);
+  border-bottom-color: rgba(185, 154, 85, 0.75);
+  background: rgba(255, 253, 248, 0.82);
+  border-radius: 10px;
+}
+
+.slide-track > #invitation .invitation-event-location,
+.slide-track > #reception-invitation .invitation-event-location {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: rgba(255, 253, 248, 0.82);
+}
+
+.slide-track > #invitation .invitation-event-actions,
+.slide-track > #reception-invitation .invitation-event-actions {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 253, 248, 0.82);
+  border-radius: 12px;
+  padding: 8px;
+}
+
+.invitation-page-card .section-title {
+  margin: 12px 0 22px;
+}
+
+.invitation-welcome {
+  max-width: 560px;
+  margin: 0 auto 10px;
+  color: var(--muted);
+  font-family: var(--heading);
+  font-size: 17px;
+  line-height: 1.65;
+  letter-spacing: 0.3px;
+}
+
+.invitation-couple-names {
+  margin: 0 0 20px;
+  color: var(--royal-blue);
+  font-family: var(--script);
+  font-size: 52px;
+  line-height: 1;
+}
+
+.invitation-couple-names span {
+  color: var(--gold-dark);
+  font-family: var(--heading);
+  font-size: 28px;
+}
+
+.invitation-page-details {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  width: 100%;
+  max-width: 520px;
+  margin: 4px 0 18px;
+  padding: 18px 12px;
+  border-top: 1px solid rgba(213, 181, 109, 0.75);
+  border-bottom: 1px solid rgba(213, 181, 109, 0.75);
+}
+
+.invitation-page-details p {
+  min-width: 180px;
+  margin: 0;
+  color: var(--royal-blue);
+  font-family: var(--heading);
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+.invitation-page-details strong {
+  color: var(--gold-dark);
+  font-family: var(--body);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.invitation-detail-divider {
+  width: 1px;
+  height: 58px;
+  background: rgba(213, 181, 109, 0.75);
+}
+
+.invitation-page-details.single p {
+  min-width: 220px;
+}
+
+.invitation-page-card .invitation-event-location {
+  margin: 0 0 18px;
+  color: var(--royal-blue);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.invitation-page-card .invitation-event-actions {
+  max-width: 520px;
+  margin: 0;
+  padding-top: 0;
+}
+
 .invitation-section .ornament,
 .invitation-section .section-label,
 .couple-names,
@@ -2266,37 +2546,6 @@ body {
   will-change: transform;
 }
 
-.slide-hint {
-  position: fixed;
-  z-index: 1100;
-  left: 50%;
-  bottom: 18px;
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  padding: 9px 16px;
-  transform: translateX(-50%);
-  border: 1px solid rgba(213, 181, 109, 0.6);
-  border-radius: 999px;
-  background: rgba(7, 29, 74, 0.88);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
-  color: #ead69d;
-  font-size: 11px;
-  letter-spacing: 1px;
-  pointer-events: none;
-  backdrop-filter: blur(8px);
-}
-
-.slide-hint i {
-  font-size: 15px;
-  animation: swipeHint 1.5s ease-in-out infinite;
-}
-
-@keyframes swipeHint {
-  0%, 100% { transform: translateX(0); }
-  50% { transform: translateX(8px); }
-}
-
 .slide-track > * {
   flex: 0 0 100vw;
   width: 100vw;
@@ -2496,11 +2745,6 @@ body {
 }
 
 @media (max-width: 767px) {
-  .slide-hint {
-    bottom: 12px;
-    padding: 8px 13px;
-  }
-
   .slide-track > #story .row {
     --bs-gutter-y: 1.25rem;
   }
@@ -2539,6 +2783,94 @@ body {
     margin-top: 10px;
     padding: 8px 12px;
     font-size: 22px;
+  }
+
+  .invitation-event-cards {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 16px auto 14px;
+  }
+
+  .invitation-event-card {
+    min-height: 330px;
+    padding: 18px 12px 12px;
+  }
+
+  .invitation-card-ornament {
+    font-size: 20px;
+  }
+
+  .invitation-event-card h3 {
+    margin: 8px 0 5px;
+    font-size: 23px;
+  }
+
+  .invitation-couple-names {
+    margin-bottom: 10px;
+    font-size: 30px;
+  }
+
+  .invitation-event-card p {
+    font-size: 12px;
+  }
+
+  .invitation-event-actions {
+    padding-top: 8px;
+  }
+
+  .invitation-event-actions a {
+    min-height: 42px;
+    font-size: 11px;
+  }
+
+  .invitation-page-card {
+    min-height: 520px;
+    padding: 30px 14px 24px;
+  }
+
+  .invitation-page-card .ornament {
+    margin: 8px 0;
+  }
+
+  .invitation-page-card .section-title {
+    margin: 8px 0 14px;
+  }
+
+  .invitation-welcome {
+    max-width: 340px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  .invitation-couple-names {
+    margin-bottom: 12px;
+    font-size: 36px;
+  }
+
+  .invitation-couple-names span {
+    font-size: 20px;
+  }
+
+  .invitation-page-details {
+    gap: 12px;
+    margin: 4px 0 12px;
+    padding: 12px 4px;
+  }
+
+  .invitation-page-details p {
+    min-width: 0;
+    flex: 1;
+    font-size: 15px;
+  }
+
+  .invitation-detail-divider {
+    height: 48px;
+  }
+
+  .invitation-page-card .invitation-event-location {
+    margin-bottom: 12px;
+    font-size: 13px;
   }
 
   .slide-track > #story .story-image {
@@ -2686,5 +3018,111 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .slide-track {
     transition-duration: 0.01ms;
+  }
+}
+
+.slide-track > #invitation.section-padding,
+.slide-track > #reception-invitation.section-padding {
+  display: flex;
+  align-items: stretch;
+  padding: 0;
+  background: #fffdf8;
+}
+
+.slide-track > #invitation > .container,
+.slide-track > #reception-invitation > .container {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.slide-track > #invitation .invitation-page-card {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+  border-radius: 0;
+  background-position: center;
+  background-size: cover;
+}
+
+.slide-track > #reception-invitation .invitation-page-card {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  animation: none;
+  background: #f5eee8 url("../assets/images/receptioninvitaiton-optimized.jpg") center / auto 110% no-repeat;
+}
+
+.slide-track > #reception-invitation > .container {
+  animation: none;
+}
+
+.slide-track > #reception-invitation .invitation-page-card::before,
+.slide-track > #reception-invitation .invitation-page-card::after {
+  display: none;
+}
+
+.slide-track > #reception-invitation .invitation-page-card::before {
+  display: block;
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: -12px;
+  width: auto;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: url("../assets/images/receptioninvitaiton-optimized.jpg") center / cover no-repeat;
+  filter: blur(12px);
+  opacity: 0.28;
+}
+
+.slide-track > #reception-invitation .invitation-welcome,
+.slide-track > #reception-invitation .invitation-page-details,
+.slide-track > #reception-invitation .invitation-event-location,
+.slide-track > #reception-invitation .invitation-event-actions {
+  background: transparent;
+}
+
+.slide-track > #reception-invitation .invitation-welcome {
+  color: #5e4a3d;
+}
+
+.slide-track > #reception-invitation .invitation-page-details {
+  border-radius: 0;
+}
+
+.slide-track > #reception-invitation .invitation-event-actions {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.slide-track > #reception-invitation .invitation-event-actions a {
+  border-color: rgba(185, 154, 85, 0.72);
+  background: rgba(232, 220, 210, 0.92);
+}
+
+.slide-track > #reception-invitation .invitation-event-actions a:hover,
+.slide-track > #reception-invitation .invitation-event-actions a:focus-visible {
+  background: #d9c8b9;
+}
+
+@media (max-width: 767px) {
+  .slide-track > #invitation .invitation-page-card,
+  .slide-track > #reception-invitation .invitation-page-card {
+    padding: 30px 14px 24px;
   }
 }
